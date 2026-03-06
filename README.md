@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXQ2b25kbG40aHlrYzV0Mmc1Nnk3eGpwbWxzMDU0OHZvbXMzcHdwcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/66M6ZwJkTLYikvhrqZ/giphy.gif" width="420"/>
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXBlcjYyeHgxOWVkZjBkdW9oeDdpMjJ0Z3Ewb3U3ZTRuY2Jpdjg1cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Rpl1sod1vCXK0L2SUN/giphy.gif" width="420"/>
 </p>
 
 ---
